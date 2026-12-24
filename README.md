@@ -3,7 +3,7 @@
   <img src="./hero.webp" alt="Jayanth. Finance, made clear. Three phones showing the Truth app." width="100%">
 </picture>
 
-I love finance, and I love exploring new things.
+I love finance, and I love building new and unexplored things.
 
 ## [Truth](https://truth.freefinance.site/)
 
