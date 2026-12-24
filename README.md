@@ -3,11 +3,16 @@
   <img src="./hero.webp" alt="Jayanth. Finance, made clear. Three phones showing the Truth app." width="100%">
 </picture>
 
-I'm a Chennai-based maker and a business graduate of Sri Sathya Sai Institute of Higher Learning. I craft apps that turn complicated things into clear, elegant ones, and I keep them free to use.
+I love finance, and I love exploring new things.
 
 ## [Truth](https://truth.freefinance.site/)
 
 A run-walk timer, GPS run tracker and running coach for Android and iPhone. It also has home workouts, watch apps and a food scanner.
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./nimbu-still.jpg">
+  <img src="./nimbu.webp" alt="Nimbu, Truth's mascot, walking through a park on one iPhone and coding on a laptop on another." width="100%">
+</picture>
 
 **[Get it on Google Play](https://play.google.com/store/apps/details?id=com.foodscanrate.app)** · **[Download on the App Store](https://apps.apple.com/app/id6833518323)**
 
